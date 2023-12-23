@@ -5,7 +5,7 @@ mkdir hello
 cd hello
 go mod init example.com/hello
 go get golang.org/x/example/hello/reverse
-touch hello.go
+code hello.go
 ```
 
 ```go
