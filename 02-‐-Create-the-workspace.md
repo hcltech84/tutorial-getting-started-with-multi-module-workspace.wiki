@@ -14,7 +14,7 @@ go work use ./example/hello
 
 # Now you can add your own code into module 2 and call this code from module 1:
 ## Add a function Int() to module 2
-touch example/hello/reverse/init.go
+touch example/hello/reverse/int.go
 ## Use function Int() in module 1
 code hello/hello.go
 ```
