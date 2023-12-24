@@ -7,8 +7,8 @@ go work init ./hello
 go run ./hello
 
 # Download module 2 from external
-# Since our current project is a Git repository, we can't add another Git repository, instead download module 2 as submodule
-git submodule add https://go.googlesource.com/example example
+# Since our current project is a Git repository, we can't add another Git repository.
+# It turns out that we can download module 2 as submodule. However, submodule is out of scope. Will read it later.
 
 # Use module 2 as your own module.
 go work use ./example/hello
